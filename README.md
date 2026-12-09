@@ -12,3 +12,7 @@ Just a rottenman with no achievements. 🥺
 - ![I love Ferris badge](https://ferris.love/badge/love)
 
 *I love making friends!* You can find me at: [enitanureya@outlook.com](mailto:enitanureya@outlook.com). (See [here](https://enita.cn/about/#jie-shu) for more contact info)
+
+You can also find me in Elite Dangerous as [CMDR Enita](https://inara.cz/elite/cmdr/547516).
+
+[![Elite Dangerous banner](https://inara.cz/data/sig/547/547516.jpg)](https://inara.cz/elite/cmdr/547516)
